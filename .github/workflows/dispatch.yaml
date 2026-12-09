@@ -479,6 +479,9 @@ jobs:
           curl -o .github/linters/.stylelintrc.json https://raw.githubusercontent.com/dmzoneill/dmzoneill/main/.github/linters/.stylelintrc.json
           curl -o .github/linters/.htmlhintrc https://raw.githubusercontent.com/dmzoneill/dmzoneill/main/.github/linters/.htmlhintrc
           curl -o .github/linters/.eslintrc.json https://raw.githubusercontent.com/dmzoneill/dmzoneill/main/.github/linters/.eslintrc.json
+          # Black: use the central 120-column config unless the repo ships its own.
+          # Ruff format already runs at 120; without this black falls back to its default of 88 and the two disagree.
+          [ -f .github/linters/.python-black ] || curl -fsS -o .github/linters/.python-black https://raw.githubusercontent.com/dmzoneill/dmzoneill/main/.github/linters/.python-black
       
       - name: Set environment variables
         run: |

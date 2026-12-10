@@ -1,84 +1,31 @@
-# ⚡ Activity · 78
+# ⚡ Activity · 25
 
 [← Back to profile](README.md) · [View on GitHub](https://github.com/dmzoneill)
 
 <table>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>2d ago</sub></td></tr>
-<tr><td>💬</td><td><a href="https://github.com/dmzoneill/Leecharr/pull/1968">Bump AngleSharp and 16 others</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>15h ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/seedarr.net/commits/main">Pushed to main</a><br/><sub><code>seedarr.net</code></sub></td><td align="right"><sub>2d ago</sub></td></tr>
-<tr><td>💬</td><td><a href="https://github.com/dmzoneill/Leecharr/pull/1969">Bump the nuget group with 19 updates</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>14h ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/leecharr.net/commits/main">Pushed to main</a><br/><sub><code>leecharr.net</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/commits/main">Pushed to main</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/wayvox/commits/main">Pushed to main</a><br/><sub><code>wayvox</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/commits/main">Pushed to main</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/commits/main">Pushed to main</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>2d ago</sub></td></tr>
-<tr><td>💬</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/pull/360">chore(deps): bump the uv group across 1 directory with 13 updates</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/ashtangayogacork.ie-android/commits/main">Pushed to main</a><br/><sub><code>ashtangayogacork.ie-android</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/ashtangayogacork.ie-android/commits/dependabot/gradle/gradle-8d074ac431">Pushed to dependabot/gradle/gradle-8d074ac431</a><br/><sub><code>ashtangayogacork.ie-android</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dev-prod-watcher/commits/main">Pushed to main</a><br/><sub><code>aa-dev-prod-watcher</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/DFakeSeeder/commits/main">Pushed to main</a><br/><sub><code>DFakeSeeder</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dns-checker/commits/main">Pushed to main</a><br/><sub><code>aa-dns-checker</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/csig_onp-chef_repo/commits/main">Pushed to main</a><br/><sub><code>csig_onp-chef_repo</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>5d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>5d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/CSIG-SW-SDN-NOS-CHEF-REPO/commits/main">Pushed to main</a><br/><sub><code>CSIG-SW-SDN-NOS-CHEF-REPO</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/ashtangayogacork.ie-wearos/commits/dependabot/gradle/gradle-a7bdb7e37a">Pushed to dependabot/gradle/gradle-a7bdb7e37a</a><br/><sub><code>ashtangayogacork.ie-wearos</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
-<tr><td>💬</td><td><a href="https://github.com/dmzoneill/securetty/pull/196">Fix Codacy findings (pyflakes, pylint, bandit B112/B608, semgrep SQL)</a><br/><sub><code>securetty</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/fix/codacy-void-arrow-braces">Pushed to fix/codacy-void-arrow-braces</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>5d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/fix/codacy-void-arrow-braces">Pushed to fix/codacy-void-arrow-braces</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>5d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>5d ago</sub></td></tr>
-<tr><td>💬</td><td><a href="https://github.com/dmzoneill/Seedarr/pull/1473">Bump the nuget group with 15 updates</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>5d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dev-prod-watcher/commits/main">Pushed to main</a><br/><sub><code>aa-dev-prod-watcher</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dev-prod-watcher/commits/main">Pushed to main</a><br/><sub><code>aa-dev-prod-watcher</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/xdock/commits/master">Pushed to master</a><br/><sub><code>xdock</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dev-prod-watcher/commits/main">Pushed to main</a><br/><sub><code>aa-dev-prod-watcher</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/fastmcp/commits/main">Pushed to main</a><br/><sub><code>fastmcp</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/terraform-provider-ansible/commits/main">Pushed to main</a><br/><sub><code>terraform-provider-ansible</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/insights-mcp/commits/main">Pushed to main</a><br/><sub><code>insights-mcp</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/insights-inventory-frontend/commits/master">Pushed to master</a><br/><sub><code>insights-inventory-frontend</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/event-driven-ansible-1/commits/main">Pushed to main</a><br/><sub><code>event-driven-ansible-1</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ccx-notification-writer/commits/master">Pushed to master</a><br/><sub><code>ccx-notification-writer</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible-chatbot-stack/commits/main">Pushed to main</a><br/><sub><code>ansible-chatbot-stack</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Intel-forks/intel-graphics-compiler/commits/master">Pushed to master</a><br/><sub><code>intel-graphics-compiler</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/vscode/commits/main">Pushed to main</a><br/><sub><code>vscode</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/Android-Password-Store/commits/develop">Pushed to develop</a><br/><sub><code>Android-Password-Store</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/zuul-config/commits/master">Pushed to master</a><br/><sub><code>zuul-config</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/podman-compose/commits/main">Pushed to main</a><br/><sub><code>podman-compose</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/insights-advisor-frontend/commits/master">Pushed to master</a><br/><sub><code>insights-advisor-frontend</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/vulnerability-ui/commits/master">Pushed to master</a><br/><sub><code>vulnerability-ui</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/insights-frontend-builder-common/commits/master">Pushed to master</a><br/><sub><code>insights-frontend-builder-common</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/compliance-backend/commits/master">Pushed to master</a><br/><sub><code>compliance-backend</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/awx-operator-1/commits/devel">Pushed to devel</a><br/><sub><code>awx-operator-1</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible-rulebook/commits/main">Pushed to main</a><br/><sub><code>ansible-rulebook</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>💬</td><td><a href="https://github.com/dmzoneill/Leecharr/pull/1960">Bump the nuget group with 17 updates</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>💬</td><td><a href="https://github.com/dmzoneill/Leecharr/pull/1959">Bump coverlet.collector and 5 others</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/xdock/commits/master">Pushed to master</a><br/><sub><code>xdock</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/xdock/commits/master">Pushed to master</a><br/><sub><code>xdock</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/xdock/commits/master">Pushed to master</a><br/><sub><code>xdock</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/nemo-extensions/commits/master">Pushed to master</a><br/><sub><code>nemo-extensions</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/sources-api-go/commits/main">Pushed to main</a><br/><sub><code>sources-api-go</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/metrics-service/commits/devel">Pushed to devel</a><br/><sub><code>metrics-service</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/galaxy-importer/commits/master">Pushed to master</a><br/><sub><code>galaxy-importer</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/floorist/commits/master">Pushed to master</a><br/><sub><code>floorist</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/awx-plugins/commits/devel">Pushed to devel</a><br/><sub><code>awx-plugins</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/bonfire/commits/master">Pushed to master</a><br/><sub><code>bonfire</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Intel-forks/sriov-cni/commits/master">Pushed to master</a><br/><sub><code>sriov-cni</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/rhsm-subscriptions/commits/main">Pushed to main</a><br/><sub><code>rhsm-subscriptions</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/insights-chrome/commits/master">Pushed to master</a><br/><sub><code>insights-chrome</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/django-ansible-base/commits/devel">Pushed to devel</a><br/><sub><code>django-ansible-base</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible.platform/commits/devel">Pushed to devel</a><br/><sub><code>ansible.platform</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible-navigator/commits/main">Pushed to main</a><br/><sub><code>ansible-navigator</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible-dev-tools/commits/main">Pushed to main</a><br/><sub><code>ansible-dev-tools</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible-ai-connect-service/commits/main">Pushed to main</a><br/><sub><code>ansible-ai-connect-service</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Intel-forks/multus-cni/commits/master">Pushed to master</a><br/><sub><code>multus-cni</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>💬</td><td><a href="https://github.com/dmzoneill-forks/xdock/pull/999">Upstream PR #2799: docking: Restore panelBox height even if…</a><br/><sub><code>xdock</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>💬</td><td><a href="https://github.com/dmzoneill-forks/xdock/pull/995">Upstream PR #2798: utils: Only monitor actors for destruction</a><br/><sub><code>xdock</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>💬</td><td><a href="https://github.com/dmzoneill-forks/xdock/pull/990">Upstream PR #2796: docking: Start dock state as shown when the dock…</a><br/><sub><code>xdock</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/Jackett/commits/master">Pushed to master</a><br/><sub><code>Jackett</code></sub></td><td align="right"><sub>15h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/patchman-ui/commits/master">Pushed to master</a><br/><sub><code>patchman-ui</code></sub></td><td align="right"><sub>15h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible.platform/commits/devel">Pushed to devel</a><br/><sub><code>ansible.platform</code></sub></td><td align="right"><sub>15h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Intel-forks/torch-xpu-ops/commits/main">Pushed to main</a><br/><sub><code>torch-xpu-ops</code></sub></td><td align="right"><sub>15h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/commits/main">Pushed to main</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>10h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/commits/sonarcloud/redhat-ai-workflow-S7502-slop-daemon">Pushed to sonarcloud/redhat-ai-workflow-S7502-slop-daemon</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>10h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/commits/sonarcloud/redhat-ai-workflow-S7502-slop-daemon">Pushed to sonarcloud/redhat-ai-workflow-S7502-slop-daemon</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>11h ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/aib-android-app/pull/4">Fix polynomial ReDoS in HTML scraping regexes</a><br/><sub><code>aib-android-app</code></sub></td><td align="right"><sub>3h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/commits/main">Pushed to main</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>11h ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/lm051-cs4023-distribute-systems-shapes/pull/5">Replace Java serialization on the shape socket</a><br/><sub><code>lm051-cs4023-distribute-systems-shapes</code></sub></td><td align="right"><sub>7h ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/pull/364">fix(slop): keep a reference to background scan tasks (Sonar S7502)</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>7h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/wayvox/commits/main">Pushed to main</a><br/><sub><code>wayvox</code></sub></td><td align="right"><sub>13h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/pull/373">Remove inline pylint suppressions from scheduler_job_runner.py</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>9h ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/pull/364">fix(slop): keep a reference to background scan tasks (Sonar S7502)</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>9h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/pull/364">fix(slop): keep a reference to background scan tasks (Sonar S7502)</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>10h ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/securetty/pull/197">fix(lint): resolve super-linter findings in dispatcher/app.py and…</a><br/><sub><code>securetty</code></sub></td><td align="right"><sub>11h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/deluge/commits/develop">Pushed to develop</a><br/><sub><code>deluge</code></sub></td><td align="right"><sub>15h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/vscode-ansible/commits/main">Pushed to main</a><br/><sub><code>vscode-ansible</code></sub></td><td align="right"><sub>15h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/data-pipeline/commits/main">Pushed to main</a><br/><sub><code>data-pipeline</code></sub></td><td align="right"><sub>15h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ccx-notification-service/commits/master">Pushed to master</a><br/><sub><code>ccx-notification-service</code></sub></td><td align="right"><sub>15h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Intel-forks/multus-cni/commits/master">Pushed to master</a><br/><sub><code>multus-cni</code></sub></td><td align="right"><sub>15h ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/pull/362">Fix incomplete URL substring checks in tests</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>12h ago</sub></td></tr>
 </table>

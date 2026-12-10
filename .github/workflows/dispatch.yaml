@@ -2004,7 +2004,7 @@ jobs:
 
       - name: Push to Cachix
         if: env.CACHIX_AUTH_TOKEN != ''
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: ${{ env.APP_NAME }}
           authToken: ${{ secrets.CACHIX_AUTH_TOKEN }}

@@ -2,10 +2,10 @@
   <clipPath id="r"><rect width="860" height="14" rx="7"/></clipPath>
   <g clip-path="url(#r)">
   <rect x="0.00" y="0" width="377.13" height="14" fill="#4F5D95"/>
-  <rect x="377.13" y="0" width="108.10" height="14" fill="#178600"/>
+  <rect x="377.13" y="0" width="108.11" height="14" fill="#178600"/>
   <rect x="485.23" y="0" width="73.73" height="14" fill="#f1e05a"/>
-  <rect x="558.96" y="0" width="58.13" height="14" fill="#3178c6"/>
-  <rect x="617.09" y="0" width="50.04" height="14" fill="#3572A5"/>
+  <rect x="558.97" y="0" width="58.13" height="14" fill="#3178c6"/>
+  <rect x="617.09" y="0" width="50.03" height="14" fill="#3572A5"/>
   <rect x="667.13" y="0" width="42.36" height="14" fill="#e34c26"/>
   <rect x="709.49" y="0" width="38.56" height="14" fill="#663399"/>
   <rect x="748.05" y="0" width="35.01" height="14" fill="#555555"/>

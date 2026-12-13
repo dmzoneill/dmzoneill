@@ -27,5 +27,14 @@ expect PKGBUILD 'pkgver=1.2.5'
 expect PKGBUILD 'source=(192x192.png)'
 expect README.md '# App 1.2.5'
 expect README.md 'Icon 192x192, needs lib 11.2.4 and 1.2.45.'
+eq_work=$(mktemp -d)
+echo 'version=1.2.4' >"$eq_work/version"
+cd "$eq_work"
+"$root/bump-version-files.sh" 1.2.4 1.2.5
+grep -qxF 'version=1.2.5' version || {
+  echo "FAIL version file: expected version=1.2.5, got $(cat version)"
+  fail=1
+}
+cd "$work"
 [ "$fail" = 0 ] && echo "PASS: only version fields changed"
 exit "$fail"

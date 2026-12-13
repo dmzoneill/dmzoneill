@@ -32,7 +32,13 @@ rep control '^Version:[[:space:]]*(epoch:)?'
 rep PKG-INFO '^Version:[[:space:]]*()'
 rep pyproject.toml '^version[[:space:]]*=[[:space:]]*(["'"'"'])'
 rep setup.py 'version[[:space:]]*=[[:space:]]*(["'"'"'])'
-if [ -f version ]; then sed -E -i "s/^${esc_old}\$/${esc_new}/" version; fi
+if [ -f version ]; then
+  if grep -qE '^[Vv]ersion[[:space:]]*=' version; then
+    sed -E -i "s/^([Vv]ersion[[:space:]]*=[[:space:]]*)${esc_old}\$/\1${esc_new}/" version
+  else
+    sed -E -i "s/^${esc_old}\$/${esc_new}/" version
+  fi
+fi
 rep_any README.md
 for f in chrome-plugin/manifest.json metadata.json package.json manifest.json; do
   rep "$f" '"version"[[:space:]]*:[[:space:]]*(")'

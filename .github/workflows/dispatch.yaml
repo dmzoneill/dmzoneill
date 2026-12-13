@@ -1139,6 +1139,18 @@ jobs:
           curl -fsSL -o /tmp/bump-version-files.sh https://raw.githubusercontent.com/dmzoneill/dmzoneill/main/bump-version-files.sh
           bash /tmp/bump-version-files.sh "$version" "$next" "${{ env.APP_NAME }}"
 
+          if [ -f version ]; then
+            if grep -qE '^[Vv]ersion[[:space:]]*=' version; then
+              on_disk=$(grep -E '^[Vv]ersion[[:space:]]*=' version | head -1 | sed -E 's/^[Vv]ersion[[:space:]]*=[[:space:]]*//' | tr -d '[:space:]')
+            else
+              on_disk=$(head -1 version | tr -d '[:space:]')
+            fi
+            if [ "$on_disk" != "$next" ]; then
+              echo "version file still \"$on_disk\" after bump to $next" >&2
+              exit 1
+            fi
+          fi
+
           if test -f CHANGELOG.md; then
             DATE_STR=$(date -u +'%Y-%m-%d')
             PREV_TAG=$(git tag --sort=-v:refname | grep -E '^v[0-9]' | head -n1)

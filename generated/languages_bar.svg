@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="14" viewBox="0 0 860 14">
   <clipPath id="r"><rect width="860" height="14" rx="7"/></clipPath>
   <g clip-path="url(#r)">
-  <rect x="0.00" y="0" width="377.06" height="14" fill="#4F5D95"/>
-  <rect x="377.06" y="0" width="108.23" height="14" fill="#178600"/>
-  <rect x="485.29" y="0" width="73.72" height="14" fill="#f1e05a"/>
-  <rect x="559.01" y="0" width="58.12" height="14" fill="#3178c6"/>
+  <rect x="0.00" y="0" width="377.05" height="14" fill="#4F5D95"/>
+  <rect x="377.05" y="0" width="108.24" height="14" fill="#178600"/>
+  <rect x="485.30" y="0" width="73.72" height="14" fill="#f1e05a"/>
+  <rect x="559.01" y="0" width="58.13" height="14" fill="#3178c6"/>
   <rect x="617.14" y="0" width="50.03" height="14" fill="#3572A5"/>
-  <rect x="667.16" y="0" width="42.35" height="14" fill="#e34c26"/>
+  <rect x="667.17" y="0" width="42.35" height="14" fill="#e34c26"/>
   <rect x="709.52" y="0" width="38.55" height="14" fill="#663399"/>
   <rect x="748.07" y="0" width="35.00" height="14" fill="#555555"/>
   <rect x="783.07" y="0" width="30.80" height="14" fill="#0298c3"/>

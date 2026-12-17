@@ -4,20 +4,20 @@
 <p align="center">
 <a href="https://github.com/dmzoneill"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/dmzoneill/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<img alt="Last updated" src="https://img.shields.io/badge/updated-2026--12--16-brightgreen?style=for-the-badge"/>
+<img alt="Last updated" src="https://img.shields.io/badge/updated-2026--12--17-brightgreen?style=for-the-badge"/>
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=dmzoneill&color=brightgreen&style=for-the-badge"/>
 </p>
 
 <p align="center">
 <a href="readme.gists.md"><img src="generated/tiles/gist.svg" width="176" height="46" alt="Gists: 24"/></a>
 <a href="readme.issues.md"><img src="generated/tiles/issue.svg" width="176" height="46" alt="Issues: 64"/></a>
-<a href="readme.pull-requests.md"><img src="generated/tiles/pr.svg" width="176" height="46" alt="Pull requests: 9"/></a>
-<a href="readme.activity.md"><img src="generated/tiles/activity.svg" width="176" height="46" alt="Activity: 80"/></a>
+<a href="readme.pull-requests.md"><img src="generated/tiles/pr.svg" width="176" height="46" alt="Pull requests: 10"/></a>
+<a href="readme.activity.md"><img src="generated/tiles/activity.svg" width="176" height="46" alt="Activity: 79"/></a>
 </p>
 
 <h3>🏢 Forks &amp; work orgs</h3>
 <p align="center">
-<a href="https://github.com/dmzoneill-forks"><img src="generated/orgs/dmzoneill-forks.svg" width="134" height="46" alt="My forks: 66 forks"/></a>
+<a href="https://github.com/dmzoneill-forks"><img src="generated/orgs/dmzoneill-forks.svg" width="134" height="46" alt="My forks: 67 forks"/></a>
 <a href="https://github.com/RedHatInsights"><img src="generated/orgs/RedHatInsights.svg" width="134" height="46" alt="RedHat Insights: 687 repos"/></a>
 <a href="https://github.com/app-sre"><img src="generated/orgs/app-sre.svg" width="134" height="46" alt="AppSRE: 142 repos"/></a>
 <a href="https://github.com/Redhat-forks"><img src="generated/orgs/Redhat-forks.svg" width="134" height="46" alt="Redhat forks: 92 forks"/></a>

@@ -3,7 +3,7 @@
 [← Back to profile](README.md) · [View on GitHub](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Admzoneill)
 
 <table>
-<tr><td>🔀</td><td><a href="https://github.com/wdominik/beauti/pull/8">Add Linux CPU and Pascal CUDA build paths</a><br/><sub><code>beauti#8</code></sub></td><td align="right"><sub>16h ago</sub></td></tr>
+<tr><td>🔀</td><td><a href="https://github.com/wdominik/beauti/pull/8">Add Linux CPU and Pascal CUDA build paths</a><br/><sub><code>beauti#8</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/lm051-cs4023-distribute-systems-shapes/pull/5">Replace Java serialization on the shape socket</a><br/><sub><code>lm051-cs4023-distribute-systems-shapes#5</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/agents/pull/9">Dedup Gmail/CLI code, split gworkspace_client, Email dataclass,…</a><br/><sub><code>agents#9</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/home-helper-scripts/pull/3">Stop logging full Sonarr season payloads</a><br/><sub><code>home-helper-scripts#3</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>

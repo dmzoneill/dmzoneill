@@ -272,6 +272,23 @@
       ]
     }
   },
+  "https://api.github.com/repos/dmzoneill/EC-SI-OpenStack/actions/workflows": {
+    "t": 1797594937.892407,
+    "v": {
+      "workflows": [
+        {
+          "name": "CICD",
+          "path": ".github/workflows/main.yml",
+          "state": "active"
+        },
+        {
+          "name": "Dependabot Updates",
+          "path": "dynamic/dependabot/dependabot-updates",
+          "state": "active"
+        }
+      ]
+    }
+  },
   "https://api.github.com/repos/dmzoneill/EC-SI-OsPostConfig/actions/workflows": {
     "t": 1797565424.5396574,
     "v": {

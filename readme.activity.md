@@ -10,7 +10,7 @@
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dev-prod-watcher/commits/main">Pushed to main</a><br/><sub><code>aa-dev-prod-watcher</code></sub></td><td align="right"><sub>2d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dns-checker/commits/main">Pushed to main</a><br/><sub><code>aa-dns-checker</code></sub></td><td align="right"><sub>2d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/dmzoneill/commits/main">Pushed to main</a><br/><sub><code>dmzoneill</code></sub></td><td align="right"><sub>2d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/beauti/commits/main">Pushed to main</a><br/><sub><code>beauti</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/beauti/commits/main">Pushed to main</a><br/><sub><code>beauti</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/wayvox/commits/main">Pushed to main</a><br/><sub><code>wayvox</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/DFakeSeeder/commits/main">Pushed to main</a><br/><sub><code>DFakeSeeder</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
@@ -21,8 +21,8 @@
 <tr><td>💬</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/pull/381">chore(deps): bump the uv group across 1 directory with 15 updates</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/webdis/commits/master">Pushed to master</a><br/><sub><code>webdis</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/tower-analytics-frontend/commits/devel">Pushed to devel</a><br/><sub><code>tower-analytics-frontend</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/sources-superkey-worker/commits/master">Pushed to master</a><br/><sub><code>sources-superkey-worker</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/sources-api-go/commits/main">Pushed to main</a><br/><sub><code>sources-api-go</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/sources-superkey-worker/commits/master">Pushed to master</a><br/><sub><code>sources-superkey-worker</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/eda-server/commits/main">Pushed to main</a><br/><sub><code>eda-server</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ccx-notification-writer/commits/master">Pushed to master</a><br/><sub><code>ccx-notification-writer</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/chrome-service-backend/commits/main">Pushed to main</a><br/><sub><code>chrome-service-backend</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
@@ -80,10 +80,10 @@
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/gnome-oled-shield/commits/main">Pushed to main</a><br/><sub><code>gnome-oled-shield</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/insights-advisor-frontend/commits/master">Pushed to master</a><br/><sub><code>insights-advisor-frontend</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Intel-forks/torch-xpu-ops/commits/main">Pushed to main</a><br/><sub><code>torch-xpu-ops</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/fix/mse-prefer-fallback-test">Pushed to fix/mse-prefer-fallback-test</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>

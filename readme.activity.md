@@ -1,15 +1,16 @@
-# ⚡ Activity · 84
+# ⚡ Activity · 85
 
 [← Back to profile](README.md) · [View on GitHub](https://github.com/dmzoneill)
 
 <table>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Xenith/commits/main">Pushed to main</a><br/><sub><code>Xenith</code></sub></td><td align="right"><sub>2d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/redhatter/commits/main">Pushed to main</a><br/><sub><code>redhatter</code></sub></td><td align="right"><sub>2d ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/Seedarr/pull/1495">chore: upgrade application to .NET 11</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>2h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Xenith/commits/main">Pushed to main</a><br/><sub><code>Xenith</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/redhatter/commits/main">Pushed to main</a><br/><sub><code>redhatter</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/commits/main">Pushed to main</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>2d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dev-prod-watcher/commits/main">Pushed to main</a><br/><sub><code>aa-dev-prod-watcher</code></sub></td><td align="right"><sub>2d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dns-checker/commits/main">Pushed to main</a><br/><sub><code>aa-dns-checker</code></sub></td><td align="right"><sub>2d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/dmzoneill/commits/main">Pushed to main</a><br/><sub><code>dmzoneill</code></sub></td><td align="right"><sub>2d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dev-prod-watcher/commits/main">Pushed to main</a><br/><sub><code>aa-dev-prod-watcher</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dns-checker/commits/main">Pushed to main</a><br/><sub><code>aa-dns-checker</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/dmzoneill/commits/main">Pushed to main</a><br/><sub><code>dmzoneill</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/beauti/commits/main">Pushed to main</a><br/><sub><code>beauti</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/wayvox/commits/main">Pushed to main</a><br/><sub><code>wayvox</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/DFakeSeeder/commits/main">Pushed to main</a><br/><sub><code>DFakeSeeder</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>

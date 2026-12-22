@@ -1,16 +1,37 @@
-# ⚡ Activity · 85
+# ⚡ Activity · 64
 
 [← Back to profile](README.md) · [View on GitHub](https://github.com/dmzoneill)
 
 <table>
-<tr><td>💬</td><td><a href="https://github.com/dmzoneill/Seedarr/pull/1495">chore: upgrade application to .NET 11</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>19h ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Xenith/commits/main">Pushed to main</a><br/><sub><code>Xenith</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/redhatter/commits/main">Pushed to main</a><br/><sub><code>redhatter</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/pull/390">fix(aa-performance): offload blocking file I/O in async tools…</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>21m ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/pull/389">refactor(persona-loader): add public tool_to_module API and remove…</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>1h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/lm051-cs4001-computer-applications-robocode-reefer/pull/3">Fix CodeQL implicit byte casts in Movement.moveDirection</a><br/><sub><code>lm051-cs4001-computer-applications-robocode-reefer</code></sub></td><td align="right"><sub>3h ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/pull/386">Fix SonarCloud S7493 in notification_engine.py and make it lint-clean</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>3h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>11h ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/pull/384">chore(deps): bump the uv group across 1 directory with 20 updates</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>6h ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/Leecharr/pull/1976">chore(deps-dev): bump the npm group across 1 directory with 2 updates</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>6h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/metrics-utility/commits/devel">Pushed to devel</a><br/><sub><code>metrics-utility</code></sub></td><td align="right"><sub>12h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/insights-ingress-go/commits/master">Pushed to master</a><br/><sub><code>insights-ingress-go</code></sub></td><td align="right"><sub>12h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/floorist/commits/master">Pushed to master</a><br/><sub><code>floorist</code></sub></td><td align="right"><sub>12h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible-lint/commits/main">Pushed to main</a><br/><sub><code>ansible-lint</code></sub></td><td align="right"><sub>12h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible-ai-connect-operator/commits/main">Pushed to main</a><br/><sub><code>ansible-ai-connect-operator</code></sub></td><td align="right"><sub>12h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/webpack/commits/main">Pushed to main</a><br/><sub><code>webpack</code></sub></td><td align="right"><sub>12h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/Jackett/commits/master">Pushed to master</a><br/><sub><code>Jackett</code></sub></td><td align="right"><sub>12h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/rhc/commits/main">Pushed to main</a><br/><sub><code>rhc</code></sub></td><td align="right"><sub>12h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/podman/commits/main">Pushed to main</a><br/><sub><code>podman</code></sub></td><td align="right"><sub>12h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/event-driven-ansible-1/commits/main">Pushed to main</a><br/><sub><code>event-driven-ansible-1</code></sub></td><td align="right"><sub>12h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/data-pipeline/commits/main">Pushed to main</a><br/><sub><code>data-pipeline</code></sub></td><td align="right"><sub>12h ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/awx-plugins/commits/devel">Pushed to devel</a><br/><sub><code>awx-plugins</code></sub></td><td align="right"><sub>12h ago</sub></td></tr>
+<tr><td>💬</td><td><a href="https://github.com/dmzoneill/Seedarr/pull/1495">chore: upgrade application to .NET 11</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Xenith/commits/main">Pushed to main</a><br/><sub><code>Xenith</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/redhatter/commits/main">Pushed to main</a><br/><sub><code>redhatter</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/commits/main">Pushed to main</a><br/><sub><code>redhat-ai-workflow</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dev-prod-watcher/commits/main">Pushed to main</a><br/><sub><code>aa-dev-prod-watcher</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dns-checker/commits/main">Pushed to main</a><br/><sub><code>aa-dns-checker</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/dmzoneill/commits/main">Pushed to main</a><br/><sub><code>dmzoneill</code></sub></td><td align="right"><sub>3d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dev-prod-watcher/commits/main">Pushed to main</a><br/><sub><code>aa-dev-prod-watcher</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/aa-dns-checker/commits/main">Pushed to main</a><br/><sub><code>aa-dns-checker</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/dmzoneill/commits/main">Pushed to main</a><br/><sub><code>dmzoneill</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/beauti/commits/main">Pushed to main</a><br/><sub><code>beauti</code></sub></td><td align="right"><sub>5d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/wayvox/commits/main">Pushed to main</a><br/><sub><code>wayvox</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/DFakeSeeder/commits/main">Pushed to main</a><br/><sub><code>DFakeSeeder</code></sub></td><td align="right"><sub>4d ago</sub></td></tr>
@@ -25,8 +46,8 @@
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/sources-superkey-worker/commits/master">Pushed to master</a><br/><sub><code>sources-superkey-worker</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/sources-api-go/commits/main">Pushed to main</a><br/><sub><code>sources-api-go</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/eda-server/commits/main">Pushed to main</a><br/><sub><code>eda-server</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/chrome-service-backend/commits/main">Pushed to main</a><br/><sub><code>chrome-service-backend</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ccx-notification-writer/commits/master">Pushed to master</a><br/><sub><code>ccx-notification-writer</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/chrome-service-backend/commits/main">Pushed to main</a><br/><sub><code>chrome-service-backend</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible-creator/commits/main">Pushed to main</a><br/><sub><code>ansible-creator</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/receptor-1/commits/devel">Pushed to devel</a><br/><sub><code>receptor-1</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/product-demos/commits/main">Pushed to main</a><br/><sub><code>product-demos</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
@@ -42,50 +63,8 @@
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/molecule/commits/main">Pushed to main</a><br/><sub><code>molecule</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/insights-chrome/commits/master">Pushed to master</a><br/><sub><code>insights-chrome</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible-documentation/commits/devel">Pushed to devel</a><br/><sub><code>ansible-documentation</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible/commits/devel">Pushed to devel</a><br/><sub><code>ansible</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible-backstage-plugins/commits/main">Pushed to main</a><br/><sub><code>ansible-backstage-plugins</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
+<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible/commits/devel">Pushed to devel</a><br/><sub><code>ansible</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/zed/commits/main">Pushed to main</a><br/><sub><code>zed</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/nzbhydra2/commits/master">Pushed to master</a><br/><sub><code>nzbhydra2</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/Jackett/commits/master">Pushed to master</a><br/><sub><code>Jackett</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/insights-inventory-frontend/commits/master">Pushed to master</a><br/><sub><code>insights-inventory-frontend</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/vulnerability-ui/commits/master">Pushed to master</a><br/><sub><code>vulnerability-ui</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/widget-layout/commits/master">Pushed to master</a><br/><sub><code>widget-layout</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/podman/commits/main">Pushed to main</a><br/><sub><code>podman</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/metrics-utility/commits/devel">Pushed to devel</a><br/><sub><code>metrics-utility</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/event-driven-ansible-1/commits/main">Pushed to main</a><br/><sub><code>event-driven-ansible-1</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/django-ansible-base/commits/devel">Pushed to devel</a><br/><sub><code>django-ansible-base</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible-rulebook/commits/main">Pushed to main</a><br/><sub><code>ansible-rulebook</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible-navigator/commits/main">Pushed to main</a><br/><sub><code>ansible-navigator</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Intel-forks/sriov-cni/commits/master">Pushed to master</a><br/><sub><code>sriov-cni</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/deluge/commits/develop">Pushed to develop</a><br/><sub><code>deluge</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/rhc/commits/main">Pushed to main</a><br/><sub><code>rhc</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/pylibssh/commits/devel">Pushed to devel</a><br/><sub><code>pylibssh</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Intel-forks/intel-xpu-backend-for-triton/commits/main">Pushed to main</a><br/><sub><code>intel-xpu-backend-for-triton</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/qontract-schemas/commits/main">Pushed to main</a><br/><sub><code>qontract-schemas</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/frontend-operator/commits/main">Pushed to main</a><br/><sub><code>frontend-operator</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/compliance-backend/commits/master">Pushed to master</a><br/><sub><code>compliance-backend</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/awx/commits/devel">Pushed to devel</a><br/><sub><code>awx</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/vscode-ansible/commits/main">Pushed to main</a><br/><sub><code>vscode-ansible</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/receptor/commits/devel">Pushed to devel</a><br/><sub><code>receptor</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/insights-host-inventory/commits/master">Pushed to master</a><br/><sub><code>insights-host-inventory</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/ansible.platform/commits/devel">Pushed to devel</a><br/><sub><code>ansible.platform</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/webpack/commits/main">Pushed to main</a><br/><sub><code>webpack</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill-forks/gnome-oled-shield/commits/main">Pushed to main</a><br/><sub><code>gnome-oled-shield</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Redhat-forks/insights-advisor-frontend/commits/master">Pushed to master</a><br/><sub><code>insights-advisor-frontend</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/Intel-forks/torch-xpu-ops/commits/main">Pushed to main</a><br/><sub><code>torch-xpu-ops</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Leecharr/commits/main">Pushed to main</a><br/><sub><code>Leecharr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/main">Pushed to main</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
-<tr><td>⬆️</td><td><a href="https://github.com/dmzoneill/Seedarr/commits/fix/mse-prefer-fallback-test">Pushed to fix/mse-prefer-fallback-test</a><br/><sub><code>Seedarr</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 </table>

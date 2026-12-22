@@ -4,15 +4,15 @@
 <p align="center">
 <a href="https://github.com/dmzoneill"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/dmzoneill/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<img alt="Last updated" src="https://img.shields.io/badge/updated-2026--12--21-brightgreen?style=for-the-badge"/>
+<img alt="Last updated" src="https://img.shields.io/badge/updated-2026--12--22-brightgreen?style=for-the-badge"/>
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=dmzoneill&color=brightgreen&style=for-the-badge"/>
 </p>
 
 <p align="center">
 <a href="readme.gists.md"><img src="generated/tiles/gist.svg" width="176" height="46" alt="Gists: 24"/></a>
 <a href="readme.issues.md"><img src="generated/tiles/issue.svg" width="176" height="46" alt="Issues: 64"/></a>
-<a href="readme.pull-requests.md"><img src="generated/tiles/pr.svg" width="176" height="46" alt="Pull requests: 10"/></a>
-<a href="readme.activity.md"><img src="generated/tiles/activity.svg" width="176" height="46" alt="Activity: 85"/></a>
+<a href="readme.pull-requests.md"><img src="generated/tiles/pr.svg" width="176" height="46" alt="Pull requests: 16"/></a>
+<a href="readme.activity.md"><img src="generated/tiles/activity.svg" width="176" height="46" alt="Activity: 64"/></a>
 </p>
 
 <h3>🏢 Forks &amp; work orgs</h3>
@@ -38,7 +38,7 @@
 <td width="20%"><img src='https://img.shields.io/badge/-%20-178600?style=flat-square' width='10' height='10'/> <b>C#</b><br/><sub>32.4 MB · 12.5%</sub><br/><img src="images/spacer.svg" width="140" height="1" alt=""/></td>
 <td width="20%"><img src='https://img.shields.io/badge/-%20-f1e05a?style=flat-square' width='10' height='10'/> <b>JavaScript</b><br/><sub>22.0 MB · 8.5%</sub><br/><img src="images/spacer.svg" width="140" height="1" alt=""/></td>
 <td width="20%"><img src='https://img.shields.io/badge/-%20-3178c6?style=flat-square' width='10' height='10'/> <b>TypeScript</b><br/><sub>17.4 MB · 6.7%</sub><br/><img src="images/spacer.svg" width="140" height="1" alt=""/></td>
-<td width="20%"><img src='https://img.shields.io/badge/-%20-3572A5?style=flat-square' width='10' height='10'/> <b>Python</b><br/><sub>15.0 MB · 5.8%</sub><br/><img src="images/spacer.svg" width="140" height="1" alt=""/></td>
+<td width="20%"><img src='https://img.shields.io/badge/-%20-3572A5?style=flat-square' width='10' height='10'/> <b>Python</b><br/><sub>14.9 MB · 5.7%</sub><br/><img src="images/spacer.svg" width="140" height="1" alt=""/></td>
 </tr><tr>
 <td width="20%"><img src='https://img.shields.io/badge/-%20-e34c26?style=flat-square' width='10' height='10'/> <b>HTML</b><br/><sub>12.7 MB · 4.9%</sub><br/><img src="images/spacer.svg" width="140" height="1" alt=""/></td>
 <td width="20%"><img src='https://img.shields.io/badge/-%20-663399?style=flat-square' width='10' height='10'/> <b>CSS</b><br/><sub>11.5 MB · 4.4%</sub><br/><img src="images/spacer.svg" width="140" height="1" alt=""/></td>
@@ -55,8 +55,8 @@
 <td width="20%"><img src='https://img.shields.io/badge/-%20-8b949e?style=flat-square' width='10' height='10'/> <b>Classic ASP</b><br/><sub>836 KB · 0.3%</sub><br/><img src="images/spacer.svg" width="140" height="1" alt=""/></td>
 <td width="20%"><img src='https://img.shields.io/badge/-%20-8b949e?style=flat-square' width='10' height='10'/> <b>Visual Basic .NET</b><br/><sub>723 KB · 0.3%</sub><br/><img src="images/spacer.svg" width="140" height="1" alt=""/></td>
 <td width="20%"><img src='https://img.shields.io/badge/-%20-8b949e?style=flat-square' width='10' height='10'/> <b>TeX</b><br/><sub>590 KB · 0.2%</sub><br/><img src="images/spacer.svg" width="140" height="1" alt=""/></td>
+<td width="20%"><img src='https://img.shields.io/badge/-%20-427819?style=flat-square' width='10' height='10'/> <b>Makefile</b><br/><sub>494 KB · 0.2%</sub><br/><img src="images/spacer.svg" width="140" height="1" alt=""/></td>
 <td width="20%"><img src='https://img.shields.io/badge/-%20-701516?style=flat-square' width='10' height='10'/> <b>Ruby</b><br/><sub>488 KB · 0.2%</sub><br/><img src="images/spacer.svg" width="140" height="1" alt=""/></td>
-<td width="20%"><img src='https://img.shields.io/badge/-%20-427819?style=flat-square' width='10' height='10'/> <b>Makefile</b><br/><sub>486 KB · 0.2%</sub><br/><img src="images/spacer.svg" width="140" height="1" alt=""/></td>
 
 </tr>
 </table>
@@ -174,7 +174,7 @@
 <td align="center" valign="top" width="33%"><a href="https://github.com/dmzoneill/home-helper-scripts"><img src="https://raw.githubusercontent.com/dmzoneill/home-helper-scripts/main/.github/logo.png" width="48" alt="home-helper-scripts"/><br/><b>home-​helper-​scripts</b></a><br/><sub>Collection of personal home automation and helper scripts</sub><br/><sub><img src='https://img.shields.io/badge/-%20-3572A5?style=flat-square' width='10' height='10'/> Python  · 2022</sub><br/><a href='https://github.com/dmzoneill/home-helper-scripts/actions/workflows/main.yml'><img src='https://github.com/dmzoneill/home-helper-scripts/actions/workflows/main.yml/badge.svg' alt='CI'/></a></td>
 <td align="center" valign="top" width="33%"><a href="https://github.com/dmzoneill/lidarr-youtube-downloader"><img src="https://raw.githubusercontent.com/dmzoneill/lidarr-youtube-downloader/main/.github/logo.png" width="48" alt="lidarr-youtube-downloader"/><br/><b>lidarr-​youtube-​downloader</b></a><br/><sub>Lidar youtube downloader</sub><br/><sub><img src='https://img.shields.io/badge/-%20-3572A5?style=flat-square' width='10' height='10'/> Python ★ 79 · 2022</sub><br/><a href='https://github.com/dmzoneill/lidarr-youtube-downloader/actions/workflows/main.yml'><img src='https://github.com/dmzoneill/lidarr-youtube-downloader/actions/workflows/main.yml/badge.svg' alt='CI'/></a></td>
 </tr><tr>
-<td align="center" valign="top" width="33%"><a href="https://github.com/dmzoneill/docker-media-center"><img src="https://raw.githubusercontent.com/dmzoneill/docker-media-center/main/.github/logo.png" width="48" alt="docker-media-center"/><br/><b>docker-​media-​center</b></a><br/><sub>Docker Compose media center stack (Plex,​ Sonarr,​ Radarr,​…</sub><br/><sub><img src='https://img.shields.io/badge/-%20-3572A5?style=flat-square' width='10' height='10'/> Python  · 2022</sub><br/><a href='https://github.com/dmzoneill/docker-media-center/actions/workflows/main.yml'><img src='https://github.com/dmzoneill/docker-media-center/actions/workflows/main.yml/badge.svg' alt='CI'/></a></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/dmzoneill/media-center"><img src="https://raw.githubusercontent.com/dmzoneill/media-center/main/.github/logo.png" width="48" alt="media-center"/><br/><b>media-​center</b></a><br/><sub>Docker Compose media center stack (Plex,​ Sonarr,​ Radarr,​…</sub><br/><sub><img src='https://img.shields.io/badge/-%20-3572A5?style=flat-square' width='10' height='10'/> Python  · 2022</sub><br/><a href='https://github.com/dmzoneill/media-center/actions/workflows/main.yml'><img src='https://github.com/dmzoneill/media-center/actions/workflows/main.yml/badge.svg' alt='CI'/></a></td>
 
 </tr>
 </table>

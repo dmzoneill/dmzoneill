@@ -2,8 +2,8 @@
   <clipPath id="r"><rect width="860" height="14" rx="7"/></clipPath>
   <g clip-path="url(#r)">
   <rect x="0.00" y="0" width="376.60" height="14" fill="#4F5D95"/>
-  <rect x="376.60" y="0" width="108.40" height="14" fill="#178600"/>
-  <rect x="485.00" y="0" width="73.59" height="14" fill="#f1e05a"/>
+  <rect x="376.60" y="0" width="108.41" height="14" fill="#178600"/>
+  <rect x="485.01" y="0" width="73.59" height="14" fill="#f1e05a"/>
   <rect x="558.59" y="0" width="58.73" height="14" fill="#3178c6"/>
   <rect x="617.32" y="0" width="49.98" height="14" fill="#3572A5"/>
   <rect x="667.30" y="0" width="42.30" height="14" fill="#e34c26"/>

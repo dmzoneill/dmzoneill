@@ -6,13 +6,78 @@ import os
 import shutil
 import subprocess
 import tempfile
+import textwrap
 import unittest
 from pathlib import Path
 
-import yaml
-
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOW = ROOT / ".github" / "workflows" / "codacy.yaml"
+
+
+def workflow_permissions(block, indent):
+    """Read one permissions mapping from the workflow."""
+    marker = "\n" + " " * indent + "permissions:\n"
+    result = {}
+    for line in block.split(marker, 1)[1].splitlines():
+        if not line.startswith(" " * (indent + 2)) or line.lstrip().startswith("steps:"):
+            break
+        key, value = line.strip().split(": ", 1)
+        result[key] = value
+    return result
+
+
+def workflow_field(step, key, value):
+    """Store a scalar workflow field."""
+    if key == "with":
+        step[key] = {}
+    elif value in ("true", "false"):
+        step[key] = value == "true"
+    else:
+        step[key] = value
+
+
+def workflow_step(block):
+    """Read one step from this workflow."""
+    name, _, rest = block.partition("\n")
+    step = {"name": name, "with": {}}
+    lines = rest.splitlines()
+    current = ""
+    index = 0
+    while index < len(lines):
+        line = lines[index]
+        index += 1
+        if line.startswith("        ") and not line.startswith("         ") and not line.lstrip().startswith("#"):
+            current, _, value = line.strip().partition(":")
+            value = value.strip()
+            if current == "run" and value == "|":
+                body = []
+                while index < len(lines) and (not lines[index] or lines[index].startswith("          ")):
+                    body.append(lines[index])
+                    index += 1
+                step["run"] = textwrap.dedent("\n".join(body)).rstrip("\n") + "\n"
+            else:
+                workflow_field(step, current, value)
+        elif current == "with" and line.startswith("          ") and ": " in line:
+            key, value = line.strip().split(": ", 1)
+            step["with"][key] = value
+    return step
+
+
+def load_workflow():
+    """Read the fields tested here from this workflow without third-party dependencies."""
+    text = WORKFLOW.read_text(encoding="utf-8")
+    top, jobs = text.split("\njobs:\n", 1)
+    job_header, steps_text = jobs.split("\n    steps:\n", 1)
+    blocks = ("\n" + steps_text).split("\n      - name: ")
+    return {
+        "permissions": workflow_permissions(top, 0),
+        "jobs": {
+            "codacy-security-scan": {
+                "permissions": workflow_permissions(job_header + "\n", 4),
+                "steps": [workflow_step(block) for block in blocks[1:]],
+            }
+        },
+    }
 
 
 def make_run(tool, entries, rules=None):
@@ -79,7 +144,7 @@ class CodacySarifTest(unittest.TestCase):
 
     def setUp(self):
         """Load the workflow and create temporary directories."""
-        self.workflow = yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))
+        self.workflow = load_workflow()
         self.steps = self.workflow["jobs"]["codacy-security-scan"]["steps"]
         self.prepare = next(step for step in self.steps if step.get("id") == "prepare_sarif")
         temp = Path(tempfile.mkdtemp())

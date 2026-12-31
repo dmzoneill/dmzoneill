@@ -1,17 +1,22 @@
-# 🔀 Pull requests · 26
+# 🔀 Pull requests · 31
 
 [← Back to profile](README.md) · [View on GitHub](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Admzoneill)
 
 <table>
-<tr><td>🔀</td><td><a href="https://github.com/dmzoneill/dmzoneill/pull/59">Merge repeated Codacy SARIF runs before uploading to code scanning</a><br/><sub><code>dmzoneill#59</code></sub></td><td align="right"><sub>7h ago</sub></td></tr>
-<tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Seedarr/pull/1647">fix(frontend): load full torrent list on reconnect without cached…</a><br/><sub><code>Seedarr#1647</code></sub></td><td align="right"><sub>11h ago</sub></td></tr>
+<tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Seedarr/pull/1672">Declare nullable input for exported downsampling utility</a><br/><sub><code>Seedarr#1672</code></sub></td><td align="right"><sub>just now</sub></td></tr>
+<tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Leecharr/pull/2147">Declare that HarvesterPanel array indexing can return undefined</a><br/><sub><code>Leecharr#2147</code></sub></td><td align="right"><sub>just now</sub></td></tr>
+<tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Seedarr/pull/1671">Declare that HarvesterPanel array indexing can return undefined</a><br/><sub><code>Seedarr#1671</code></sub></td><td align="right"><sub>1m ago</sub></td></tr>
+<tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Leecharr/pull/2146">Rewrite NAL unit inspection loops as while loops</a><br/><sub><code>Leecharr#2146</code></sub></td><td align="right"><sub>1m ago</sub></td></tr>
+<tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Seedarr/pull/1669">Dispose watch folder file watcher with the service</a><br/><sub><code>Seedarr#1669</code></sub></td><td align="right"><sub>2h ago</sub></td></tr>
+<tr><td>🔀</td><td><a href="https://github.com/dmzoneill/dmzoneill/pull/59">Merge repeated Codacy SARIF runs before uploading to code scanning</a><br/><sub><code>dmzoneill#59</code></sub></td><td align="right"><sub>16h ago</sub></td></tr>
+<tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Seedarr/pull/1647">fix(frontend): load full torrent list on reconnect without cached…</a><br/><sub><code>Seedarr#1647</code></sub></td><td align="right"><sub>20h ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Leecharr/pull/1997">Show a readable message when adding a tracker fails with an HTML…</a><br/><sub><code>Leecharr#1997</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Seedarr/pull/1518">Fix command palette selection resetting to the first row after each…</a><br/><sub><code>Seedarr#1518</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/android-digiweb-usage/pull/12">fix: build with Gradle 9 and AGP 9.5.3, migrate to AndroidX</a><br/><sub><code>android-digiweb-usage#12</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/ashtangayogacork.ie-android/pull/17">fix: build with AGP 9.5.3 on Gradle 9 and repair source compile errors</a><br/><sub><code>ashtangayogacork.ie-android#17</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Leecharr/pull/1992">Codacy: avoid object injection sinks in SpeedSchedule day lookups</a><br/><sub><code>Leecharr#1992</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/pull/408">fix(extension): clear npm dependency vulnerabilities in…</a><br/><sub><code>redhat-ai-workflow#408</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
-<tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Leecharr/pull/1991">fix(codacy): resolve object-injection findings in MediaPlayerModal</a><br/><sub><code>Leecharr#1991</code></sub></td><td align="right"><sub>6d ago</sub></td></tr>
+<tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Leecharr/pull/1991">fix(codacy): resolve object-injection findings in MediaPlayerModal</a><br/><sub><code>Leecharr#1991</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/securetty/pull/200">docs(security): remove personal email from SECURITY.md (Codacy PII…</a><br/><sub><code>securetty#200</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Chuckbot/pull/102">fix(deps): axios 1.21.0, parse5 8.1.1 (Dependabot #448, #449)</a><br/><sub><code>Chuckbot#102</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/DFakeSeeder/pull/140">fix(codacy): use SystemRandom for traffic pattern simulation (B311)</a><br/><sub><code>DFakeSeeder#140</code></sub></td><td align="right"><sub>1w ago</sub></td></tr>

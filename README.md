@@ -1,6 +1,6 @@
 <p align="center"><img src=".github/logo.png" width="130" alt="dmzoneill logo"/></p>
 <h1 align="center">David O'Neill</h1>
-<p align="center"><i>Engineering at Red Hat · AI-driven developer workflows · 186 public repos</i></p>
+<p align="center"><i>Engineering at Red Hat · AI-driven developer workflows · 187 public repos</i></p>
 <p align="center">
 <a href="https://github.com/dmzoneill"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/dmzoneill/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -12,7 +12,7 @@
 <a href="readme.gists.md"><img src="generated/tiles/gist.svg" width="176" height="46" alt="Gists: 24"/></a>
 <a href="readme.issues.md"><img src="generated/tiles/issue.svg" width="176" height="46" alt="Issues: 64"/></a>
 <a href="readme.pull-requests.md"><img src="generated/tiles/pr.svg" width="176" height="46" alt="Pull requests: 29"/></a>
-<a href="readme.activity.md"><img src="generated/tiles/activity.svg" width="176" height="46" alt="Activity: 34"/></a>
+<a href="readme.activity.md"><img src="generated/tiles/activity.svg" width="176" height="46" alt="Activity: 40"/></a>
 </p>
 
 <h3>🏢 Forks &amp; work orgs</h3>
@@ -87,7 +87,14 @@
 </tr>
 </table>
 
-<h2>🗂 All projects (186)</h2>
+<h2>🗂 All projects (187)</h2>
+<h3>📅 2027 · 1</h3>
+<table>
+<tr>
+<td align="center" valign="top" width="33%"><a href="https://github.com/dmzoneill/wallpaper-free"><img src="https://raw.githubusercontent.com/dmzoneill/dmzoneill/main/.github/logo.png" width="48" alt="wallpaper-free"/><br/><b>wallpaper-​free</b></a><br/><sub></sub><br/><sub><img src='https://img.shields.io/badge/-%20-f1e05a?style=flat-square' width='10' height='10'/> JavaScript  · 2027</sub></td>
+
+</tr>
+</table>
 <h3>📅 2026 · 14</h3>
 <table>
 <tr>

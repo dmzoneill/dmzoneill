@@ -3288,9 +3288,20 @@
     }
   },
   "https://api.github.com/repos/dmzoneill/wallpaper-free/actions/workflows": {
-    "t": 1798845099.948997,
+    "t": 1798894614.5520692,
     "v": {
-      "workflows": []
+      "workflows": [
+        {
+          "name": "CICD",
+          "path": ".github/workflows/main.yml",
+          "state": "active"
+        },
+        {
+          "name": "Dependabot Updates",
+          "path": "dynamic/dependabot/dependabot-updates",
+          "state": "active"
+        }
+      ]
     }
   },
   "https://api.github.com/repos/dmzoneill/wayvox/actions/workflows": {

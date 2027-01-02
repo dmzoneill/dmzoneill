@@ -11,8 +11,8 @@
 <p align="center">
 <a href="readme.gists.md"><img src="generated/tiles/gist.svg" width="176" height="46" alt="Gists: 24"/></a>
 <a href="readme.issues.md"><img src="generated/tiles/issue.svg" width="176" height="46" alt="Issues: 64"/></a>
-<a href="readme.pull-requests.md"><img src="generated/tiles/pr.svg" width="176" height="46" alt="Pull requests: 29"/></a>
-<a href="readme.activity.md"><img src="generated/tiles/activity.svg" width="176" height="46" alt="Activity: 41"/></a>
+<a href="readme.pull-requests.md"><img src="generated/tiles/pr.svg" width="176" height="46" alt="Pull requests: 30"/></a>
+<a href="readme.activity.md"><img src="generated/tiles/activity.svg" width="176" height="46" alt="Activity: 37"/></a>
 </p>
 
 <h3>🏢 Forks &amp; work orgs</h3>
@@ -91,7 +91,7 @@
 <h3>📅 2027 · 1</h3>
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><a href="https://github.com/dmzoneill/wallpaper-free"><img src="https://raw.githubusercontent.com/dmzoneill/dmzoneill/main/.github/logo.png" width="48" alt="wallpaper-free"/><br/><b>wallpaper-​free</b></a><br/><sub></sub><br/><sub><img src='https://img.shields.io/badge/-%20-f1e05a?style=flat-square' width='10' height='10'/> JavaScript  · 2027</sub></td>
+<td align="center" valign="top" width="33%"><a href="https://github.com/dmzoneill/wallpaper-free"><img src="https://raw.githubusercontent.com/dmzoneill/dmzoneill/main/.github/logo.png" width="48" alt="wallpaper-free"/><br/><b>wallpaper-​free</b></a><br/><sub></sub><br/><sub><img src='https://img.shields.io/badge/-%20-f1e05a?style=flat-square' width='10' height='10'/> JavaScript  · 2027</sub><br/><a href='https://github.com/dmzoneill/wallpaper-free/actions/workflows/main.yml'><img src='https://github.com/dmzoneill/wallpaper-free/actions/workflows/main.yml/badge.svg' alt='CI'/></a></td>
 
 </tr>
 </table>

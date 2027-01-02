@@ -3,7 +3,7 @@
 [← Back to profile](README.md) · [View on GitHub](https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Admzoneill)
 
 <table>
-<tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Leecharr/pull/2157">fix(codacy): avoid object injection sink in DatabaseExplorer drag…</a><br/><sub><code>Leecharr#2157</code></sub></td><td align="right"><sub>13h ago</sub></td></tr>
+<tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Leecharr/pull/2157">fix(codacy): avoid object injection sink in DatabaseExplorer drag…</a><br/><sub><code>Leecharr#2157</code></sub></td><td align="right"><sub>18h ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/redhat-ai-workflow/pull/413">Express relative time thresholds as day and week durations</a><br/><sub><code>redhat-ai-workflow#413</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/Seedarr/pull/1669">Dispose watch folder file watcher with the service</a><br/><sub><code>Seedarr#1669</code></sub></td><td align="right"><sub>1d ago</sub></td></tr>
 <tr><td>🔀</td><td><a href="https://github.com/dmzoneill/dmzoneill/pull/59">Merge repeated Codacy SARIF runs before uploading to code scanning</a><br/><sub><code>dmzoneill#59</code></sub></td><td align="right"><sub>2d ago</sub></td></tr>
